@@ -1,0 +1,12 @@
+{
+  "model": "PinnedDescriptorPackage",
+  "steps": [
+    {"event":"SwapSource","after":{"path":"inode_a"}},
+    {"event":"SwapTarget","after":{"target":"Absent"}},
+    "OpenSource", "Fstat", "Approve",
+    {"event":"SwapSource","after":{"path":"inode_b"}},
+    "Prepare", {"event":"OpenXb","after":{"target":"Fresh"}},
+    {"event":"SwapTarget","after":{"target":"DanglingSymlink"}},
+    "Copy", "Fchmod"
+  ]
+}

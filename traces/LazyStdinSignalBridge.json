@@ -1,0 +1,7 @@
+{
+  "model": "LazyStdinSignalBridge",
+  "steps": [
+    "NonEmptyPayload", "AdvanceWrite", "AdvanceWrite",
+    "FastFail", "ReceiveHup", "Poll", "Terminated"
+  ]
+}

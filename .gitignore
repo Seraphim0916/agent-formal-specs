@@ -1,0 +1,5 @@
+/states/
+/.work/
+*Trace*.bin
+__pycache__/
+/target/

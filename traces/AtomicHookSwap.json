@@ -1,0 +1,1 @@
+{"model":"AtomicHookSwap","steps":["Look","Backup","Backup","Backup","Backup","Backup","Journal","Swap","Swap","Crash","BeginBack","Restore","Crash","BeginBack","Restore","Restore","Restore","Restore","Restore",{"event":"Finish","after":{"phase":"back"}}]}

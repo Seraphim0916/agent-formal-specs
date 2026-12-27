@@ -1,0 +1,11 @@
+{
+  "model": "SignedTrustOverlay",
+  "steps": [
+    "ApproveOrigin", "ProbePass", "StageOverlay", "PublishOverlay",
+    {"event":"DispatchCliVerified","after":{"lane":"verified","pin":1}},
+    "StageOverlay",
+    {"event":"AutoUpdate","after":{"revision":2,"staged":1,"pin":0,"probed":false,"signatureOK":false,"lane":"idle"}},
+    "ProbePass", "StageOverlay", "PublishOverlay",
+    {"event":"DispatchCliVerified","after":{"lane":"verified","pin":2}}
+  ]
+}

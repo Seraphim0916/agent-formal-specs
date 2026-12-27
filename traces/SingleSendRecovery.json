@@ -1,0 +1,1 @@
+{"model":"SingleSendRecovery","steps":["Submit","LostRequest","FencedAbsent","Submit","LostAck",{"event":"Receipt","after":{"phase":"done","delivered":1}}]}

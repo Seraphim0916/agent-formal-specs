@@ -1,0 +1,1 @@
+{"model":"InboxCircuitBreaker","steps":[{"event":"Claim","after":{"batch":[1,2]}},"Dispatch",{"event":"Ambiguous","after":{"halted":true}},"Verified","Claim","Dispatch","Verified"]}
